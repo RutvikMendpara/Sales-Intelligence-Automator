@@ -1,0 +1,460 @@
+{
+  "id": "2d9e7ffd-46a7-47ab-b5ca-b4db386d7fd1",
+  "status": "done",
+  "total": 15,
+  "completed": 15,
+  "created_at": "2026-12-09T04:58:44.099116Z",
+  "finished_at": "2026-12-09T04:59:10.266175Z",
+  "leads": [
+    {
+      "id": 1,
+      "position": 0,
+      "raw_input": "https://www.houstonroofingonline.com",
+      "company_name": null,
+      "location": null,
+      "input_url": "https://www.houstonroofingonline.com",
+      "resolved_url": "https://www.houstonroofingonline.com",
+      "resolution_source": "input",
+      "pages_scraped": [
+        "https://houstonroofingonline.com/",
+        "https://houstonroofingonline.com/commercial-roofing/",
+        "https://houstonroofingonline.com/commercial-and-multi-family-roofing-gallery-houston/",
+        "https://houstonroofingonline.com/blog/multi-family-roofing-tips-for-property-managers-houston-tx/"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "Houston Roofing & Construction",
+        "company_overview": "Houston Roofing & Construction provides roof replacement, repairs, inspections, and siding services for residential, commercial, and multi-family properties in the Greater Houston area. Founded in 2009, they offer manufacturer-neutral guidance and structured planning for businesses, property managers, and building owners.",
+        "core_offering": "Commercial and multi-family roofing systems, flat/low-slope and metal roofing, repairs, maintenance, inspections, and siding",
+        "target_customer": "Commercial property owners, property managers, apartment complexes, HOAs, developers, and businesses",
+        "customer_type": "Mixed",
+        "b2b_qualified": true,
+        "qualification_reasoning": "The company has a dedicated commercial and multi-family roofing division serving property managers, businesses, and HOAs with specific commercial roofing systems and project oversight.",
+        "evidence": [
+          "Flat, low-slope, and metal roofing systems, coatings, repairs, replacements, and new construction for Houston commercial properties.",
+          "Roofing for apartments, townhomes, and multi-building properties with coordinated installs and tenant-aware execution.",
+          "Real Projects For Businesses, Property Managers & Multi-Family Communities"
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "How do you currently handle tenant and stakeholder communication during larger multi-building commercial roof replacements?",
+          "What specific maintenance or inspection programs do you typically offer to property managers overseeing multiple commercial or multi-family assets?",
+          "How do your manufacturer-neutral guidance and tiered good/better/best options factor into your commercial client proposals and budget planning?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:58:51.393289Z"
+      }
+    },
+    {
+      "id": 2,
+      "position": 1,
+      "raw_input": "BrightPlay Turf – Artificial Turf &amp; Landscaping, Chicago IL",
+      "company_name": "BrightPlay Turf",
+      "location": "Chicago, IL",
+      "input_url": null,
+      "resolved_url": "https://brightplayturf.com",
+      "resolution_source": "search",
+      "pages_scraped": [
+        "https://brightplayturf.com",
+        "https://brightplayturf.com/about/",
+        "https://brightplayturf.com/commercial-turf-installation/",
+        "https://brightplayturf.com/residential-turf-installation/"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "BrightPlay Turf",
+        "company_overview": "BrightPlay Turf provides custom artificial turf design and installation services for both residential and commercial properties in the Chicago area. The company specializes in creating low-maintenance outdoor and indoor spaces such as lawns, rooftops, playgrounds, and athletic areas.",
+        "core_offering": "Custom artificial turf design and installation",
+        "target_customer": "Homeowners, commercial clients, schools, property managers, and organizations",
+        "customer_type": "Mixed",
+        "b2b_qualified": true,
+        "qualification_reasoning": "The company explicitly targets commercial clients, property managers, and organizations with dedicated commercial turf services for offices, schools, and apartment courtyards.",
+        "evidence": [
+          "BrightPlay Turf delivers customized artificial turf solutions for residential and commercial properties across the Chicago region.",
+          "We work with both homeowners and commercial clients across Chicago",
+          "Our expert team works closely with businesses, property managers, and organizations to create clean, low-maintenance outdoor areas"
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "How do you currently source and procure your synthetic turf materials for large-scale commercial and school installations?",
+          "What challenges do you face with project timelines when coordinating installations for commercial property managers or apartment complexes in the Chicago area?",
+          "Are you looking to scale your commercial division to handle larger athletic fields and corporate campus projects this year?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:58:53.388304Z"
+      }
+    },
+    {
+      "id": 3,
+      "position": 2,
+      "raw_input": "https://www.springhilllandscaping.com",
+      "company_name": null,
+      "location": null,
+      "input_url": "https://www.springhilllandscaping.com",
+      "resolved_url": "https://www.springhilllandscaping.com",
+      "resolution_source": "input",
+      "pages_scraped": [
+        "https://www.springhilllandscaping.com",
+        "http://springhilllandscaping.com/index.php/services/",
+        "https://springhilllandscaping.com/index.php/king-of-the-hill-services/",
+        "https://springhilllandscaping.com/index.php/products-compare/"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "King of the Hill",
+        "company_overview": "King of the Hill provides landscaping, lawn maintenance, sod installation, pavers, fencing, and dumpster rental services. The company caters to both residential homeowners and commercial properties across Central Florida, including Hernando County.",
+        "core_offering": "Landscaping, lawn maintenance, tree and bush care, pavers, fencing, sod installation, and dump/dumpster services",
+        "target_customer": "Residential homeowners and commercial property managers/businesses",
+        "customer_type": "Mixed",
+        "b2b_qualified": true,
+        "qualification_reasoning": "The company explicitly highlights a dedicated 'Commercial Services' offering, stating they provide commercial property maintenance for businesses alongside their residential work.",
+        "evidence": [
+          "From Home Landscaping to Commercial Properties, we got ya covered.",
+          "King of the Hill is proud to offer carefully designed landscapes crafted to suit our commercial & residential clients’ preferences",
+          "We are the #1 Commercial Property Maintenance company in Central Florida offering commercial property maintenance and much more!"
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "How do you currently split your operational capacity between residential lawn care and larger commercial property maintenance contracts in Central Florida?",
+          "For your commercial dump and dumpster rental services, what types of local businesses or contractors are you primarily partnering with?",
+          "What specific challenges do you face when scaling your commercial maintenance packages compared to your standard $30 residential cuts?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:58:55.579245Z"
+      }
+    },
+    {
+      "id": 4,
+      "position": 3,
+      "raw_input": "Joe&#39;s Backyard Landscaping – Phoenix AZ",
+      "company_name": "Joe's Backyard Landscaping",
+      "location": "Phoenix, AZ",
+      "input_url": null,
+      "resolved_url": "https://www.reddit.com",
+      "resolution_source": "search",
+      "pages_scraped": [],
+      "status": "not_found",
+      "error": "Could not load website: https://www.reddit.com -> HTTP 403; https://reddit.com -> HTTP 403; http://www.reddit.com -> HTTP 403",
+      "brief": null
+    },
+    {
+      "id": 5,
+      "position": 4,
+      "raw_input": "https://www.centraltexasbarkery.com",
+      "company_name": null,
+      "location": null,
+      "input_url": "https://www.centraltexasbarkery.com",
+      "resolved_url": "https://www.centraltexasbarkery.com",
+      "resolution_source": "input",
+      "pages_scraped": [],
+      "status": "not_found",
+      "error": "Could not load website: https://www.centraltexasbarkery.com -> ConnectError; https://centraltexasbarkery.com -> ConnectError; http://www.centraltexasbarkery.com -> ConnectError",
+      "brief": null
+    },
+    {
+      "id": 6,
+      "position": 5,
+      "raw_input": "Sunrise Plumbing &amp; Drain Services – Tampa FL",
+      "company_name": "Sunrise Plumbing & Drain Services",
+      "location": "Tampa, FL",
+      "input_url": null,
+      "resolved_url": "https://sunriseplumbingteam.com",
+      "resolution_source": "search",
+      "pages_scraped": [],
+      "status": "not_found",
+      "error": "Could not load website: https://sunriseplumbingteam.com -> HTTP 403; https://www.sunriseplumbingteam.com -> HTTP 403; http://sunriseplumbingteam.com -> HTTP 403",
+      "brief": null
+    },
+    {
+      "id": 7,
+      "position": 6,
+      "raw_input": "https://www.denverlockandsafe.com",
+      "company_name": null,
+      "location": null,
+      "input_url": "https://www.denverlockandsafe.com",
+      "resolved_url": "https://www.denverlockandsafe.com",
+      "resolution_source": "input",
+      "pages_scraped": [
+        "https://denverlockandsafe.com/",
+        "https://denverlockandsafe.com/commercial-locksmith.html",
+        "https://denverlockandsafe.com/residential-locksmith.html",
+        "https://denverlockandsafe.com/emergency-locksmith-services.html"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "Denver Lock And Safe",
+        "company_overview": "Denver Lock And Safe is a 24/7 locksmith service provider operating in the Denver, CO area. They offer specialized locksmithing solutions catering to automotive, residential, and commercial sectors, including safe installation, high-security locks, and key cutting.",
+        "core_offering": "Locksmith services including lock installation, repairs, rekeying, master key systems, safe installation, and emergency lockouts.",
+        "target_customer": "Commercial businesses, property managers needing eviction or overnight services, residential homeowners, and automotive clients.",
+        "customer_type": "Mixed",
+        "b2b_qualified": true,
+        "qualification_reasoning": "The company maintains a dedicated commercial locksmith division providing B2B services such as master and sub-master key systems, emergency exit lock set ups, commercial lockouts, and contractual inspections for businesses.",
+        "evidence": [
+          "Our solutions extend to clients from automotive, residential and commercial sector, with specialists designated to cater to specific domains.",
+          "Commercial locksmith services: Safe installation/unlock, High-security lock installation, Emergency exit lock set up, Overnight lock change, Master and sub-master key system",
+          "Contractual inspection provided"
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "How do you currently handle routine contractual security inspections for your commercial clients across the Denver area?",
+          "What volume of commercial clients request advanced master and sub-master key systems versus standard keyless entry solutions?",
+          "Are you looking to scale your commercial locksmith contracts, and how do you currently source those B2B accounts?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:58:58.365030Z"
+      }
+    },
+    {
+      "id": 8,
+      "position": 7,
+      "raw_input": "Green Leaf Lawn Care – Columbus OH",
+      "company_name": "Green Leaf Lawn Care",
+      "location": "Columbus, OH",
+      "input_url": null,
+      "resolved_url": "http://www.greenleaflawnsllc.com",
+      "resolution_source": "search",
+      "pages_scraped": [
+        "http://greenleaflawnsllc.com/"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "Greenleaf Lawns",
+        "company_overview": "Greenleaf Lawns is a local lawn care and landscaping provider established in 2010, serving New Albany, Blacklick, Gahanna, and surrounding areas in Ohio. They specialize in lawn cutting management, mulch installation, pruning, bed edging, lawn repair and grading, and driveway grading.",
+        "core_offering": "Lawn cutting, mowing, trimming, edge trimming, mulch installation, pruning and trimming, mulch bed edging, clean outs, lawn repair and grading, and driveway grading.",
+        "target_customer": "Home and property owners in New Albany, Blacklick, and Gahanna.",
+        "customer_type": "B2C",
+        "b2b_qualified": false,
+        "qualification_reasoning": "The company serves residential home and property owners with residential lawn care services and does not show a dedicated commercial or B2B offering.",
+        "evidence": [
+          "Serving New Albany, Blacklick & Gahanna",
+          "As a owner operator as well as a home and property owner I understand getting the value you deserve",
+          "make your hard earned property look the best in town"
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "How are you currently handling route optimization and scheduling as you manage properties across New Albany, Blacklick, and Gahanna?",
+          "What systems are you using to manage your same-day email estimates and online credit card billing processes?",
+          "How do you track equipment maintenance and inventory for your mulch and trimming operations given that you keep your quantity low and quality high?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:58:58.888940Z"
+      }
+    },
+    {
+      "id": 9,
+      "position": 8,
+      "raw_input": "https://www.redtruckbakery.com",
+      "company_name": null,
+      "location": null,
+      "input_url": "https://www.redtruckbakery.com",
+      "resolved_url": "https://www.redtruckbakery.com",
+      "resolution_source": "input",
+      "pages_scraped": [],
+      "status": "not_found",
+      "error": "Could not load website: https://www.redtruckbakery.com -> HTTP 403; https://redtruckbakery.com -> HTTP 403; http://www.redtruckbakery.com -> HTTP 403",
+      "brief": null
+    },
+    {
+      "id": 10,
+      "position": 9,
+      "raw_input": "Blue Ridge HVAC Services – Roanoke VA",
+      "company_name": "Blue Ridge HVAC Services",
+      "location": "Roanoke, VA",
+      "input_url": null,
+      "resolved_url": "https://www.blueridgeheatingandair.com",
+      "resolution_source": "search",
+      "pages_scraped": [
+        "https://blueridgeheatingandair.com/",
+        "https://blueridgeheatingandair.com/about-us/",
+        "https://blueridgeheatingandair.com/contact/",
+        "https://blueridgeheatingandair.com/heating-emergency-service/"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "Blue Ridge Heating & Air",
+        "company_overview": "Blue Ridge Heating & Air is a heating and cooling contractor serving Roanoke, Blacksburg, Christiansburg, and the New River Valley. They provide HVAC repair, installation, emergency services, and operate a fireplace showroom in Southwest Virginia.",
+        "core_offering": "HVAC repair, installation, maintenance, emergency services, and a selection of fireplaces, stoves, and inserts",
+        "target_customer": "Homeowners and residential customers",
+        "customer_type": "B2C",
+        "b2b_qualified": false,
+        "qualification_reasoning": "The company focuses entirely on residential comfort, home heating and cooling, and fireplace retail for homeowners, with no dedicated commercial or B2B offerings mentioned.",
+        "evidence": [
+          "find the perfect fit for your home and lifestyle",
+          "invest in your home's comfort now and pay over time",
+          "We are committed to helping homeowners restore comfort quickly and efficiently"
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "How does Blue Ridge Heating & Air currently handle overflow commercial contracts if any come your way?",
+          "What kind of software do your residential dispatchers use to manage emergency repair routes across the New River Valley?",
+          "Are you looking to expand beyond residential HVAC services into light commercial property maintenance?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:59:09.209087Z"
+      }
+    },
+    {
+      "id": 11,
+      "position": 10,
+      "raw_input": "Acme Roofing &amp; Construction – Dallas TX",
+      "company_name": "Acme Roofing & Construction",
+      "location": "Dallas, TX",
+      "input_url": null,
+      "resolved_url": "http://www.acmeroofingcorp.com",
+      "resolution_source": "search",
+      "pages_scraped": [
+        "https://acmeroofingcorp.com/",
+        "https://acmeroofingcorp.com/about/",
+        "https://acmeroofingcorp.com/services/"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "ACME Roofing Corp",
+        "company_overview": "ACME Roofing Corp is a roofing contractor based out of the New York Tristate Area with over 25 to 30 years of experience. They provide professional roofing services including restorations, repairs, installations, replacements, and guttering for various properties.",
+        "core_offering": "Roof repairs, roof replacements, installations, restorations, and gutter clearance",
+        "target_customer": "Homeowners and businesses (residential and commercial properties)",
+        "customer_type": "Mixed",
+        "b2b_qualified": true,
+        "qualification_reasoning": "The company explicitly offers dedicated commercial roofing services and caters to businesses alongside residential clients.",
+        "evidence": [
+          "We handle both residential and commercial roofing.",
+          "ACME Roofing Corp offers a wide range of roofing related services for residential and commercial properties.",
+          "At ACME Roofing Corp, we offer a comprehensive roofing service to homeowners and businesses."
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "What percentage of your current roofing projects are commercial versus residential?",
+          "How do you currently source and manage large-scale commercial roofing contracts across the New York Tristate Area?",
+          "What specific challenges do you face when coordinating commercial roof replacements compared to residential jobs?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:59:08.474935Z"
+      }
+    },
+    {
+      "id": 12,
+      "position": 11,
+      "raw_input": "https://www.bostonplumbing.com",
+      "company_name": null,
+      "location": null,
+      "input_url": "https://www.bostonplumbing.com",
+      "resolved_url": "https://www.bostonplumbing.com",
+      "resolution_source": "input",
+      "pages_scraped": [
+        "https://www.bostonplumbing.com"
+      ],
+      "status": "not_found",
+      "error": "Website loaded but had no readable content (may require JavaScript or block bots)",
+      "brief": null
+    },
+    {
+      "id": 13,
+      "position": 12,
+      "raw_input": "Pacific Northwest Tree Care – Portland OR",
+      "company_name": "Pacific Northwest Tree Care",
+      "location": "Portland, OR",
+      "input_url": null,
+      "resolved_url": "https://pacificnwpdx.com",
+      "resolution_source": "search",
+      "pages_scraped": [],
+      "status": "not_found",
+      "error": "Could not load website: https://pacificnwpdx.com -> RemoteProtocolError; https://www.pacificnwpdx.com -> RemoteProtocolError; http://pacificnwpdx.com -> RemoteProtocolError",
+      "brief": null
+    },
+    {
+      "id": 14,
+      "position": 13,
+      "raw_input": "Maple Street Auto Repair – Madison WI",
+      "company_name": "Maple Street Auto Repair",
+      "location": "Madison, WI",
+      "input_url": null,
+      "resolved_url": "https://www.maplestreetrods.com",
+      "resolution_source": "search",
+      "pages_scraped": [
+        "https://www.maplestreetrods.com",
+        "https://www.maplestreetrods.com/about-us",
+        "https://www.maplestreetrods.com/services-4"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "Maple Street Rods & Collision LLC",
+        "company_overview": "Maple Street Rods & Collision LLC is a full-service auto body shop located in Strum, WI, specializing in collision repair, frame pulls, and custom vehicle restorations. The owner took over the business in October 2023 after working in the industry for years.",
+        "core_offering": "Auto body repair, collision work, frame pulls, insurance claims assistance, and custom hot rod and truck restorations.",
+        "target_customer": "Car owners, enthusiasts looking for custom vehicle restoration, and drivers needing collision repair",
+        "customer_type": "B2C",
+        "b2b_qualified": false,
+        "qualification_reasoning": "The company serves individual vehicle owners and consumers for personal auto body repair and custom car restoration, which does not meet the B2B ICP.",
+        "evidence": [
+          "repairing your late model vehicle to helping create the custom car or truck of your dreams",
+          "collision work, and we can help fix anything ranging from minor fender benders to big collision jobs",
+          "assist you with your claim to assure you gat your vehicle back on the road"
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "How are you currently managing customer communication and photo/video progress updates for your custom restoration projects?",
+          "What software or tools are you using to handle your insurance claims and estimating processes?",
+          "How do you currently source your parts and materials for heavy frame pulls and custom builds?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:59:07.158871Z"
+      }
+    },
+    {
+      "id": 15,
+      "position": 14,
+      "raw_input": "https://www.piedmontmoving.com",
+      "company_name": null,
+      "location": null,
+      "input_url": "https://www.piedmontmoving.com",
+      "resolved_url": "https://www.piedmontmoving.com",
+      "resolution_source": "input",
+      "pages_scraped": [
+        "https://www.piedmontmoving.com",
+        "https://www.piedmontmoving.com/about-us",
+        "https://www.piedmontmoving.com/storage",
+        "https://www.piedmontmoving.com/commercial-movers"
+      ],
+      "status": "done",
+      "error": null,
+      "brief": {
+        "company_name": "Piedmont Moving Systems",
+        "company_overview": "Piedmont Moving Systems is a family-owned commercial moving, warehousing, and logistics provider based in San Jose, California. Operating since 1981, they specialize in high-value asset transport, office relocations, data center transfers, and secure commercial storage for businesses across the Bay Area. They explicitly stopped handling household moves in 2015 to focus entirely on B2B special products transportation.",
+        "core_offering": "Commercial moving, office relocation, high-tech and data center transport, specialized high-value logistics, and 84,000 sq. ft. commercial warehouse storage",
+        "target_customer": "Local businesses, commercial teams, healthcare providers, biotech firms, technology companies, and hospitality/hotel projects",
+        "customer_type": "B2B",
+        "b2b_qualified": true,
+        "qualification_reasoning": "The company explicitly states they no longer handle household moves and focus exclusively on commercial relocations, high-value asset transport, and business warehousing.",
+        "evidence": [
+          "Piedmont Moving Systems specializes in commercial moves, lab and data center relocations, and secure warehouse storage in San Jose and the Bay Area.",
+          "Announced that Piedmont would no longer handle household moves, instead choosing to focus on the special products transportation side of their business.",
+          "Trusted logistics partner for healthcare, biotech, and commercial teams throughout the Bay Area."
+        ],
+        "confidence": "high",
+        "data_quality": "sufficient",
+        "sales_questions": [
+          "How does your ISO 9001:2015 certified quality management system influence your current vendor selection process for equipment transport?",
+          "What specific challenges do you face when coordinating high-tech or lab equipment relocations across the Bay Area?",
+          "How are you currently managing overflow inventory and white-glove delivery requirements out of your 84,000 sq. ft. San Jose facility?"
+        ],
+        "model_used": "gemini:gemini-2.5-flash",
+        "created_at": "2026-12-09T04:59:10.258496Z"
+      }
+    }
+  ]
+}
