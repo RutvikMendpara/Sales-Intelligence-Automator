@@ -173,3 +173,16 @@ class JobOut(BaseModel):
 class JobCreated(BaseModel):
     job_id: str
     total: int
+
+
+class JobSummary(BaseModel):
+    """Lightweight job info for listing recent runs."""
+
+    model_config = ConfigDict(from_attributes=True)
+
+    id: str
+    status: str
+    total: int
+    completed: int
+    created_at: datetime
+    finished_at: datetime | None

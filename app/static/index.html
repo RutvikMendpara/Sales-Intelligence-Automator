@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Intelligence Automator</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Sales Intelligence Automator</h1>
+    <p>Paste leads → we research their websites → AI writes a sales brief for each.</p>
+  </header>
+
+  <main class="layout">
+    <!-- Left: input + history -->
+    <aside class="sidebar">
+      <section class="panel">
+        <h2>1. Add leads</h2>
+        <label for="leads-input" class="hint">One per line: a website URL or "Company – City ST"</label>
+        <textarea id="leads-input" rows="12"
+          placeholder="https://www.example.com&#10;Joe's Plumbing – Tampa FL"></textarea>
+
+        <div class="row">
+          <button id="sample-btn" type="button" class="secondary">Load sample leads</button>
+          <button id="clear-btn" type="button" class="secondary">Clear</button>
+        </div>
+
+        <label for="file-input" class="hint">…or upload a .txt / .csv file</label>
+        <input id="file-input" type="file" accept=".txt,.csv" />
+
+        <button id="run-btn" type="button" class="primary">2. Run analysis</button>
+        <p id="form-error" class="error" hidden></p>
+      </section>
+
+      <section class="panel">
+        <div class="row space-between">
+          <h2>Recent runs</h2>
+          <button id="refresh-jobs-btn" type="button" class="link">refresh</button>
+        </div>
+        <ul id="jobs-list" class="jobs-list"><li class="muted">No runs yet</li></ul>
+      </section>
+    </aside>
+
+    <!-- Right: results -->
+    <section class="results">
+      <div id="empty-state" class="panel muted">
+        Results appear here. Try <strong>Load sample leads</strong> → <strong>Run analysis</strong>.
+      </div>
+
+      <div id="job-view" hidden>
+        <div class="panel">
+          <div class="row space-between">
+            <div>
+              <h2 id="job-title">Job</h2>
+              <p id="job-status" class="muted"></p>
+            </div>
+            <div class="row">
+              <a id="export-csv" class="button secondary" href="#">Export CSV</a>
+              <a id="export-json" class="button secondary" href="#">Export JSON</a>
+            </div>
+          </div>
+          <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+          <div id="summary" class="summary"></div>
+        </div>
+
+        <div class="filters" id="filters">
+          <button data-filter="all" class="filter active">All</button>
+          <button data-filter="qualified" class="filter">B2B qualified</button>
+          <button data-filter="not-qualified" class="filter">Not qualified</button>
+          <button data-filter="issues" class="filter">Not found / failed</button>
+        </div>
+
+        <div id="cards" class="cards"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

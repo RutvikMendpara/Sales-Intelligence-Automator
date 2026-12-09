@@ -11,6 +11,7 @@ SessionLocal = sessionmaker(bind=engine, autoflush=False, expire_on_commit=False
 
 
 class Base(DeclarativeBase):
+    """Base class for all ORM models."""
 
 def init_db() -> None:
     from app import models  
